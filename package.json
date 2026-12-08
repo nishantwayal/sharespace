@@ -1,0 +1,13 @@
+{
+  "name": "sharespace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SHARESPACE hyperlocal resource-sharing and rental marketplace preview server",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "node --check server.mjs && node --check web/app.js",
+    "lint": "node --check server.mjs && node --check web/app.js"
+  }
+}
